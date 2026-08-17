@@ -1,5 +1,14 @@
 # Changelog
 
+## v6.5.4 — Easy Mode profile visibility
+
+- Fixed Connect screen so all built-in USB, BLE, and Wi-Fi/WebSocket profiles are visible in Easy Mode.
+- Kept low-level serial, UUID, framing, and driver settings hidden in Easy Mode.
+- Added automatic built-in profile selection when switching transports with no profile selected.
+- Clarified Connect-screen labels for USB, BLE, and Wi-Fi profiles.
+
+
+
 ## v6.5.3 — Built-in USB and Wi-Fi profiles
 
 - Added built-in CANable/CANable 2.0 SLCAN profile.
