@@ -1,7 +1,7 @@
 # ROADWIRE
 
 **Vehicle CAN Bus Workbench · Vehicle Engineering Evidence Platform**  
-**Current release: v6.5.4 · Project schema 17**
+**Current release: v6.5.5 · Project schema 17**
 
 ROADWIRE is a local-first browser instrument for passive CAN/CAN-FD observation, capture, signal discovery, vehicle-network analysis, read-oriented OBD-II diagnostics, external-instrument correlation, and engineering evidence management.
 
@@ -34,6 +34,10 @@ ROADWIRE opens in **Easy Mode** with a deliberately narrow three-step workflow:
 Easy Mode keeps only the controls needed to connect/listen passively, inspect live traffic, filter messages, plot raw bytes, and chart existing decoded signals. Recording, signal definition, DBC, diagnostics, evidence, reports, project administration, gateway configuration, and advanced analysis remain available in **Advanced Mode**.
 
 Switching from Advanced back to Easy while an Advanced-only workspace is open returns to **CONNECT** without changing project data.
+
+## v6.5.5 profile selector fix
+
+The Connect screen now has independent, fully populated profile selectors for **USB**, **BLE**, and **Wi-Fi/WebSocket**. Built-ins are present directly in the HTML as a startup fallback and are also repopulated from the built-in catalogs after project initialization. This fixes the previous case where a selector could show only `— manual —`.
 
 ## Easy Mode profile visibility
 

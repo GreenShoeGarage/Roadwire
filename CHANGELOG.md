@@ -1,5 +1,19 @@
 # Changelog
 
+## v6.5.5 — Fix Connect profile selectors
+
+- Fixed BLE Connect dropdown showing only `— manual —`.
+- Fixed USB selector still rendering only project-created profiles.
+- Added the missing Wi-Fi/WebSocket profile selector to Connect.
+- Added built-in profiles directly to initial HTML as an initialization fallback.
+- Fixed transport auto-selection to use the actual `ws` transport value.
+- Fixed `syncTransportFields()` so built-in auto-selection actually runs.
+- Made USB serial connection resolve built-in profiles as well as custom profiles.
+- Made built-in USB and Gateway profiles read-only templates with COPY actions.
+- Kept UUID/URL/protocol low-level fields hidden in Easy Mode.
+
+
+
 ## v6.5.4 — Easy Mode profile visibility
 
 - Fixed Connect screen so all built-in USB, BLE, and Wi-Fi/WebSocket profiles are visible in Easy Mode.
