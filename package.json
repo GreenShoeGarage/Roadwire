@@ -1,0 +1,13 @@
+{
+  "name": "roadwire",
+  "version": "6.5.1",
+  "private": true,
+  "description": "Local-first Vehicle CAN Bus Workbench and engineering evidence platform",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
