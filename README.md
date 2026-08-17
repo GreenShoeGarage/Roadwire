@@ -1,7 +1,7 @@
 # ROADWIRE
 
 **Vehicle CAN Bus Workbench · Vehicle Engineering Evidence Platform**  
-**Current release: v6.5.1 · Project schema 17**
+**Current release: v6.5.3 · Project schema 17**
 
 ROADWIRE is a local-first browser instrument for passive CAN/CAN-FD observation, capture, signal discovery, vehicle-network analysis, read-oriented OBD-II diagnostics, external-instrument correlation, and engineering evidence management.
 
@@ -34,6 +34,41 @@ ROADWIRE opens in **Easy Mode** with a deliberately narrow three-step workflow:
 Easy Mode keeps only the controls needed to connect/listen passively, inspect live traffic, filter messages, plot raw bytes, and chart existing decoded signals. Recording, signal definition, DBC, diagnostics, evidence, reports, project administration, gateway configuration, and advanced analysis remain available in **Advanced Mode**.
 
 Switching from Advanced back to Easy while an Advanced-only workspace is open returns to **CONNECT** without changing project data.
+
+## Built-in USB profiles
+
+ROADWIRE includes read-only USB serial templates for:
+
+- **CANable / CANable 2.0 SLCAN**
+- **LAWICEL CANUSB / Generic LAWICEL**
+- **CANtact SLCAN**
+- **Generic USB CDC SLCAN**
+
+These presets configure the browser serial path for passive LAWICEL/SLCAN-style operation. Native candleLight/SocketCAN devices should use the Linux ROADWIRE Gateway rather than being presented as direct browser-serial adapters.
+
+## Built-in Wi-Fi / WebSocket profiles
+
+ROADWIRE includes protocol-oriented WebSocket templates for:
+
+- **ROADWIRE Gateway — RWG/1.1**
+- **ROADWIRE ESP32 Gateway**
+- **ROADWIRE Linux / SocketCAN Gateway**
+- **Generic SLCAN over WebSocket**
+- **Generic CAN Text WebSocket**
+
+These profiles describe network protocol/framing and default endpoint patterns. They do not claim raw-CAN support for proprietary Wi-Fi OBD dongles.
+
+## Built-in BLE profiles
+
+ROADWIRE includes read-only BLE transport templates for:
+
+- **Nordic / ESP32 NUS UART** — Nordic UART Service UUIDs, suitable for NUS-compatible BLE serial gateways.
+- **Microchip Transparent UART** — the documented Microchip Transparent UART service used by RN4870/RN4871, BM70, RNBD-family and related modules.
+- **HM-10 / BT05 FFE0 UART** — the common FFE0 service / FFE1 read-write-notify pattern used by HM-10-style modules and many clones.
+
+These are **BLE transport profiles, not claims that a particular commercial dongle exposes raw CAN**. The attached firmware must still output ROADWIRE-compatible CAN text/SLCAN data. Clone firmware and vendor revisions can change UUIDs; verify the service/characteristic layout when a device does not connect.
+
+Built-ins are always available, are not stored as project-custom profiles, and can be copied into an editable custom profile.
 
 ## Major capabilities
 

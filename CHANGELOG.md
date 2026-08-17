@@ -1,5 +1,28 @@
 # Changelog
 
+## v6.5.3 — Built-in USB and Wi-Fi profiles
+
+- Added built-in CANable/CANable 2.0 SLCAN profile.
+- Added built-in LAWICEL CANUSB / generic LAWICEL profile.
+- Added built-in CANtact SLCAN profile.
+- Added built-in generic USB CDC SLCAN profile.
+- Added built-in ROADWIRE RWG/1.1, ESP32, Linux/SocketCAN, SLCAN-WebSocket and generic CAN-text WebSocket profiles.
+- Built-in USB/Wi-Fi profiles are read-only templates and can be copied into editable custom profiles.
+- No proprietary Wi-Fi OBD adapter is presented as transparent raw CAN without protocol evidence.
+
+
+
+## v6.5.2 — Built-in BLE transport profiles
+
+- Added built-in Nordic / ESP32 Nordic UART Service (NUS) profile.
+- Added built-in Microchip Transparent UART profile.
+- Added built-in HM-10 / BT05 FFE0/FFE1 UART profile.
+- Built-in profiles are read-only and can be copied into editable project profiles.
+- BLE profile selection and Connection Doctor now resolve both built-in and custom profiles.
+- No BLE CAN transmission path was added.
+
+
+
 ## v6.5.1 — UI/UX cleanup
 
 - Reduced Easy Mode to `CONNECT → LIVE DATA → CHART`.
